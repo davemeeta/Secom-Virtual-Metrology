@@ -1,0 +1,10 @@
+Dataset: X=(1567, 474), failures=104, imbalance=14.1:1
+Baseline (5-fold CV): PR-AUC=0.188, ROC-AUC=0.728, recall(fail)=0.048
+
+Label efficiency (PR-AUC, mean ± std over seeds):
+frac   supervised        semi-supervised
+  5%  0.115 ± 0.059   0.094 ± 0.036
+ 10%  0.104 ± 0.031   0.097 ± 0.021
+ 20%  0.108 ± 0.029   0.130 ± 0.044
+ 40%  0.137 ± 0.041   0.132 ± 0.036
+ 80%  0.175 ± 0.048   0.195 ± 0.055
