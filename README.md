@@ -139,5 +139,5 @@ secom-virtual-metrology/
 
 ---
 
-**Developed by Meeta Dave** — M.Eng. Web Engineering, TU Chemnitz
+**Developed by Meeta Dave** — M.Sc. Web Engineering, TU Chemnitz
 Portfolio: [davemeeta.github.io](https://davemeeta.github.io) · LinkedIn: [linkedin.com/in/meetadave](https://linkedin.com/in/meetadave)
