@@ -12,7 +12,7 @@ actually needed to do so.
 ## Why this problem
 
 In real fabs, labelled outcomes (metrology / end-of-line test results) are
-scarce and expensive, while raw sensor data is abundant and mostly unlabelled.
+scarce and expensive, while raw sensor data is abundant and mostly unlabelled
 The interesting question is therefore not "can we classify with all the labels"
 but **"how well can we predict when most data is unlabelled?"** — which is where
 semi-supervised learning earns its place.
